@@ -1,22 +1,54 @@
 {
   "name": "pi-hindsight-companion",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "A standard Pi / PiWeb package for the official Hindsight coding-agent extension. Independent Windows tray manager available in the source repository.",
   "type": "module",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/leozedd/hindsight-companion.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leozedd/hindsight-companion.git"
+  },
   "homepage": "https://github.com/leozedd/hindsight-companion#readme",
-  "engines": { "node": ">=22" },
-  "keywords": ["pi-package", "pi-extension", "pi-web", "hindsight", "memory"],
-  "files": ["extension/hindsight.js", "extension/config.js", "extension/project.js", "README.md", "CHANGELOG.md", "CHANGELOG.zh-CN.md", "LICENSE", "NOTICE", "SECURITY.md", "SECURITY.zh-CN.md", "docs/CONFIGURATION.md", "docs/CONFIGURATION.zh-CN.md", "docs/README.zh-CN.md", "docs/RELEASING.md", "docs/RELEASING.zh-CN.md", "docs/NOTICE.zh-CN.md", "windows/README.md", "windows/README.zh-CN.md"],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-web",
+    "hindsight",
+    "memory"
+  ],
+  "files": [
+    "extension/hindsight.js",
+    "extension/config.js",
+    "extension/project.js",
+    "README.md",
+    "CHANGELOG.md",
+    "CHANGELOG.zh-CN.md",
+    "LICENSE",
+    "NOTICE",
+    "SECURITY.md",
+    "SECURITY.zh-CN.md",
+    "docs/CONFIGURATION.md",
+    "docs/CONFIGURATION.zh-CN.md",
+    "docs/README.zh-CN.md",
+    "docs/RELEASING.md",
+    "docs/RELEASING.zh-CN.md",
+    "docs/NOTICE.zh-CN.md",
+    "windows/README.md",
+    "windows/README.zh-CN.md"
+  ],
   "pi": {
-    "extensions": ["./extension/hindsight.js"],
+    "extensions": [
+      "./extension/hindsight.js"
+    ],
     "skills": [],
     "prompts": [],
     "themes": []
   },
   "dependencies": {
-    "@vectorize-io/hindsight-coding-agents": "0.8.7"
+    "@vectorize-io/hindsight-coding-agents": "0.9.1"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
@@ -25,5 +57,8 @@
     "release:check": "node scripts/release-check.mjs",
     "prepublishOnly": "node scripts/release-check.mjs"
   },
-  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" }
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }
