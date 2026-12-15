@@ -21,7 +21,7 @@ jobs:
         with:
           version: 10
       - run: pnpm run sync:upstream
-      - run: pnpm install --ignore-scripts
+      - run: pnpm install --no-frozen-lockfile --ignore-scripts
       - run: pnpm test
       - run: pnpm run audit:privacy
       - name: Open a reviewable update PR, never publish automatically
