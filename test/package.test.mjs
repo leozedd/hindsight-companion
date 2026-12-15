@@ -1,8 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readdir,readFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import companion,{officialSkillPath} from '../extension/hindsight.js';
+
+async function findSkillFiles(dir){
+ const entries=await readdir(dir,{withFileTypes:true});
+ const files=[];
+ for(const entry of entries){
+  const full=join(dir,entry.name);
+  if(entry.isFile()&&entry.name==='SKILL.md')files.push(full);
+  else if(entry.isDirectory())files.push(...await findSkillFiles(full));
+ }
+ return files;
+}
 
 function recorder(){
  const calls=[];
@@ -33,7 +44,9 @@ test('one extension and runtime-resolved official Skill work across package layo
  assert.deepEqual(pkg.pi.extensions,['./extension/hindsight.js']);assert.deepEqual(pkg.pi.skills,[]);
  assert.deepEqual(pkg.pi.prompts,[]);assert.deepEqual(pkg.pi.themes,[]);
  assert.ok(pkg.keywords.includes('pi-package'));assert.ok(!pkg.scripts.postinstall);
- assert.match(await readFile(join(officialSkillPath,'SKILL.md'),'utf8'),/hindsight/i);
+ const skillFiles=await findSkillFiles(officialSkillPath);
+ assert.ok(skillFiles.length>=1,'expected at least one official SKILL.md');
+ for(const file of skillFiles)assert.match(await readFile(file,'utf8'),/hindsight/i);
  assert.equal(Object.keys(pkg.dependencies).length,1);
  assert.match(pkg.dependencies['@vectorize-io/hindsight-coding-agents'],/^\d+\.\d+\.\d+$/);
 });
