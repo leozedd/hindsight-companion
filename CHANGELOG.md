@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.5]
+
+- Update official Hindsight runtime from 0.8.7 to 0.9.1.
+
 [简体中文](CHANGELOG.zh-CN.md)
 
 ## [0.1.4]
