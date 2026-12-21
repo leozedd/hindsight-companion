@@ -9,15 +9,15 @@ importers:
   .:
     dependencies:
       '@vectorize-io/hindsight-coding-agents':
-        specifier: 0.9.1
-        version: 0.9.1
+        specifier: 0.10.1
+        version: 0.10.1
 
 packages:
 
-  '@vectorize-io/hindsight-coding-agents@0.9.1':
-    resolution: {integrity: sha512-sy0bT3SmDUp5QwZJkVVkV46cJfPJR2g0R6yS3XkJazxDDaR3dYiEPNGpRszTgIP/zjFc/uN0d+NsH5ZlqQKjIw==}
+  '@vectorize-io/hindsight-coding-agents@0.10.1':
+    resolution: {integrity: sha512-m4ePdq5VPcQHppfbJIWaWLbkv2i9u5ZJPCW0Epyn467R81YRR92H9JUzdLehcp9VIe2xq78x4UnkTVDLQnHa0g==}
     hasBin: true
 
 snapshots:
 
-  '@vectorize-io/hindsight-coding-agents@0.9.1': {}
+  '@vectorize-io/hindsight-coding-agents@0.10.1': {}

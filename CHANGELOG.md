@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.6]
+
+- Update official Hindsight runtime from 0.9.1 to 0.10.1.
+
 ## [0.1.5]
 
 - Update official Hindsight runtime from 0.8.7 to 0.9.1.
