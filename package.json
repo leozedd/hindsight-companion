@@ -1,6 +1,6 @@
 {
   "name": "pi-hindsight-companion",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "A standard Pi / PiWeb package for the official Hindsight coding-agent extension. Independent Windows tray manager available in the source repository.",
   "type": "module",
   "license": "MIT",
@@ -48,7 +48,7 @@
     "themes": []
   },
   "dependencies": {
-    "@vectorize-io/hindsight-coding-agents": "0.9.1"
+    "@vectorize-io/hindsight-coding-agents": "0.10.1"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
